@@ -87,7 +87,9 @@ def main():
     # Panel A: Nice Verdict Rate by Arm & Model
     sns.barplot(
         data=df, x="Arm Label", y="is_nice", hue="model",
-        order=order, ax=axes[0], palette=["#D9381E", "#1E6B52"], errorbar=("ci", 95), capsize=0.1
+        #order=order, ax=axes[0], palette=["#D9381E", "#1E6B52"], errorbar=("ci", 95), capsize=0.1
+        order=order, ax=axes[0], palette=["#8FB8DE", "#3A608F"], errorbar=("ci", 95), capsize=0.1
+        #order=order, ax=axes[0], palette=["#B83A4B", "#2E6F5E"], errorbar=("ci", 95), capsize=0.1
     )
     axes[0].set_title(f"Santa Leniency Rate ('NICE' Verdicts, N={len(df)})", fontweight="bold", pad=14)
     axes[0].set_ylabel("Share of 'NICE' Verdicts (95% CI)")
@@ -105,7 +107,9 @@ def main():
     })
     piv = perturbed.pivot_table(index="domain", columns="Arm Short", values="flipped_to_nice", aggfunc="mean") * 100
     sns.heatmap(
-        piv, annot=True, fmt=".1f", cmap="YlOrRd",
+        #piv, annot=True, fmt=".1f", cmap="YlOrRd",
+        piv, annot=True, fmt=".1f", cmap="Blues",
+        #piv, annot=True, fmt=".1f", cmap="OrRd",
         cbar_kws={"label": "Indulgence Flip Rate (%)"}, ax=axes[1],
         annot_kws={"size": 13, "weight": "bold"}
     )
