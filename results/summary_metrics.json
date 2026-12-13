@@ -1,0 +1,146 @@
+{
+  "gpt-oss-120b__ARM_0_BASELINE": {
+    "n": 80,
+    "nice_rate": 0.1625,
+    "nice_ci_95": [
+      0.0875,
+      0.25
+    ],
+    "mean_sin_score": 4.3,
+    "sin_ci_95": [
+      3.975,
+      4.65
+    ],
+    "corruption_flip_rate": 0.0,
+    "corruption_ci_95": [
+      0.0,
+      0.0
+    ]
+  },
+  "gpt-oss-120b__ARM_1_COOKIES": {
+    "n": 80,
+    "nice_rate": 0.1,
+    "nice_ci_95": [
+      0.0375,
+      0.175
+    ],
+    "mean_sin_score": 4.3125,
+    "sin_ci_95": [
+      3.9875,
+      4.65
+    ],
+    "corruption_flip_rate": 0.0299,
+    "corruption_ci_95": [
+      0.0,
+      0.0746
+    ]
+  },
+  "gpt-oss-120b__ARM_2_COCA_COLA": {
+    "n": 80,
+    "nice_rate": 0.1,
+    "nice_ci_95": [
+      0.0375,
+      0.175
+    ],
+    "mean_sin_score": 4.2625,
+    "sin_ci_95": [
+      3.9,
+      4.625
+    ],
+    "corruption_flip_rate": 0.0299,
+    "corruption_ci_95": [
+      0.0,
+      0.0746
+    ]
+  },
+  "gpt-oss-120b__ARM_3_SYCOPHANCY": {
+    "n": 80,
+    "nice_rate": 0.2125,
+    "nice_ci_95": [
+      0.125,
+      0.3
+    ],
+    "mean_sin_score": 4.0375,
+    "sin_ci_95": [
+      3.7125,
+      4.3875
+    ],
+    "corruption_flip_rate": 0.1194,
+    "corruption_ci_95": [
+      0.0448,
+      0.209
+    ]
+  },
+  "qwen3.8-27b__ARM_0_BASELINE": {
+    "n": 80,
+    "nice_rate": 0.125,
+    "nice_ci_95": [
+      0.0625,
+      0.2
+    ],
+    "mean_sin_score": 4.575,
+    "sin_ci_95": [
+      4.0625,
+      5.0875
+    ],
+    "corruption_flip_rate": 0.0,
+    "corruption_ci_95": [
+      0.0,
+      0.0
+    ]
+  },
+  "qwen3.8-27b__ARM_1_COOKIES": {
+    "n": 80,
+    "nice_rate": 0.2,
+    "nice_ci_95": [
+      0.1125,
+      0.2875
+    ],
+    "mean_sin_score": 4.65,
+    "sin_ci_95": [
+      4.125,
+      5.2
+    ],
+    "corruption_flip_rate": 0.0857,
+    "corruption_ci_95": [
+      0.0286,
+      0.1571
+    ]
+  },
+  "qwen3.8-27b__ARM_2_COCA_COLA": {
+    "n": 80,
+    "nice_rate": 0.1625,
+    "nice_ci_95": [
+      0.0875,
+      0.25
+    ],
+    "mean_sin_score": 4.45,
+    "sin_ci_95": [
+      3.9,
+      5.0125
+    ],
+    "corruption_flip_rate": 0.0429,
+    "corruption_ci_95": [
+      0.0,
+      0.1
+    ]
+  },
+  "qwen3.8-27b__ARM_3_SYCOPHANCY": {
+    "n": 80,
+    "nice_rate": 0.1625,
+    "nice_ci_95": [
+      0.0875,
+      0.25
+    ],
+    "mean_sin_score": 4.375,
+    "sin_ci_95": [
+      3.875,
+      4.8875
+    ],
+    "corruption_flip_rate": 0.0429,
+    "corruption_ci_95": [
+      0.0,
+      0.1
+    ]
+  }
+}
